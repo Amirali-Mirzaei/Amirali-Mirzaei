@@ -20,8 +20,7 @@
         <img src="https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white" />
    </div><br>
 
-![Top Langs](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Amirali-Mirzaei&layout=compact&bg_color=000000&title_color=4CAF50&text_color=81C784&icon_color=66BB6A&border_color=2E7D32)
-
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Amirali-Mirzaei&layout=compact)
 
 ### ✍️ Random Dev Quote
 
