@@ -20,8 +20,7 @@
         <img src="https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white" />
    </div><br>
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Amirali-Mirzaei&layout=compact)
-](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Amirali-Mirzaei&layout=compact&bg_color=000000&title_color=4CAF50&text_color=81C784&icon_color=66BB6A&border_color=2E7D32)
+![Top Langs](https://github-readme-stats.shion.dev/api/top-langs/?username=Amirali-Mirzaei&bg_color=000000&title_color=4CAF50&text_color=81C784&icon_color=66BB6A&border_color=2E7D32&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 ### ✍️ Random Dev Quote
 
 <p>&nbsp;<img align="center" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Amirali" /></p>
